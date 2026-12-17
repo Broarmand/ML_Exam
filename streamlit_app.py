@@ -1,5 +1,5 @@
 """
-Unsupervised Learning CAT – deployed models
+Unsupervised Learning EXAM – deployed models
 Q1: Isoko Supermarket customer segmentation (K-Means, k = 4)
 Q2: Rwanda maize farm segmentation (K-Means, k = 3)
 
@@ -21,7 +21,7 @@ from sklearn.preprocessing import StandardScaler
 HERE = Path(__file__).parent
 SEED = 42
 
-st.set_page_config(page_title="Unsupervised Learning CAT", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Unsupervised Learning EXAM", page_icon="📊", layout="wide")
 
 # =====================================================================
 # Model loading: use the saved .joblib model; if it cannot be loaded
@@ -208,10 +208,10 @@ def batch_section(required, template_df, predict_fn, file_name):
 # Pages
 # =====================================================================
 def page_home():
-    st.title("📊 Unsupervised Learning CAT – Deployed Models")
+    st.title("📊 Unsupervised Learning EXAM – Deployed Models")
     st.markdown("**RP Kigali College – ICT Department**  \n"
-                "By **Armand Ikirezi** (26RP01866) and **Mariam Nyirarukundo** (26RP01395)")
-    st.write("This app deploys the two clustering models built in the CAT. Choose a question in the sidebar, "
+                "By **Armand Ikirezi** (26RP01866)")
+    st.write("This app deploys the two clustering models built in the Exam. Choose a question in the sidebar, "
              "enter new data, and the trained K-Means model assigns it to a segment with a recommended action.")
     c1, c2 = st.columns(2)
     with c1:
