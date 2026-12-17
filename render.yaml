@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: ml-cat-streamlit
+    name: ArmandIkirezi-mlExam
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
